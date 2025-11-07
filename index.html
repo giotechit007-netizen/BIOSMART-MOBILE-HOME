@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioSmart Mobile Home - Casas Móviles Inteligentes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>BioSmart Mobile Home</h1>
+                <p class="tagline">Viviendas Inteligentes y Sostenibles</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>El Futuro de la Vivienda Móvil</h2>
+                <p class="hero-description">
+                    Descubre casas móviles equipadas con la más avanzada tecnología de automatización,
+                    diseñadas para ofrecerte máximo confort, seguridad y eficiencia energética.
+                </p>
+                <div class="hero-buttons">
+                    <button class="cta-button" onclick="scrollToFeatures()">Descubre Más</button>
+                    <button class="cta-button secondary" onclick="scrollToContact()">Contáctanos</button>
+                </div>
+            </div>
+        </div>
+        <div class="hero-decoration"></div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Características Principales</h2>
+            <p class="section-subtitle">
+                Nuestras viviendas están diseñadas para ofrecer una alta calidad de vida, seguridad y eficiencia energética
+            </p>
+
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon">🏠</div>
+                    <h3>Automatización del Hogar</h3>
+                    <p>
+                        Controla diversos sistemas de la casa de forma centralizada o remota,
+                        a través de una aplicación móvil o asistentes de voz.
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon">💡</div>
+                    <h3>Iluminación Inteligente</h3>
+                    <p>
+                        Control total de encendido/apagado, intensidad y tonalidad de las luces
+                        para crear el ambiente perfecto en cada momento.
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon">🌡️</div>
+                    <h3>Climatización Inteligente</h3>
+                    <p>
+                        Termostatos programables que optimizan la calefacción y refrigeración
+                        para ahorrar energía, ajustándose a tus rutinas.
+                    </p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-card">
+                    <div class="feature-icon">🪟</div>
+                    <h3>Control de Persianas</h3>
+                    <p>
+                        Automatización para optimizar la entrada de luz natural y el confort térmico,
+                        mejorando la eficiencia energética.
+                    </p>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="feature-card">
+                    <div class="feature-icon">🔌</div>
+                    <h3>Electrodomésticos Inteligentes</h3>
+                    <p>
+                        Neveras, lavadoras o aspiradoras robotizadas que se pueden gestionar
+                        de forma remota o con comandos de voz.
+                    </p>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="feature-card">
+                    <div class="feature-icon">🌱</div>
+                    <h3>Eficiencia Energética</h3>
+                    <p>
+                        Diseño sostenible que reduce el consumo energético y minimiza el impacto ambiental,
+                        utilizando tecnologías verdes y renovables.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits">
+        <div class="container">
+            <h2 class="section-title">Beneficios</h2>
+            <div class="benefits-content">
+                <div class="benefit-item">
+                    <span class="benefit-icon">✓</span>
+                    <div>
+                        <h3>Máximo Confort</h3>
+                        <p>Ambiente perfecto adaptado a tus necesidades</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-icon">✓</span>
+                    <div>
+                        <h3>Ahorro Energético</h3>
+                        <p>Reduce tus facturas con tecnología inteligente</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-icon">✓</span>
+                    <div>
+                        <h3>Seguridad Avanzada</h3>
+                        <p>Sistemas de seguridad integrados y monitoreo remoto</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-icon">✓</span>
+                    <div>
+                        <h3>Sostenibilidad</h3>
+                        <p>Vive de forma responsable con el medio ambiente</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chatbot Section -->
+    <div class="chatbot-container" id="chatbotContainer">
+        <div class="chatbot-header" onclick="toggleChatbot()">
+            <div class="chatbot-title">
+                <span class="chatbot-icon">💬</span>
+                <span>Asistente Virtual</span>
+            </div>
+            <span class="toggle-icon" id="toggleIcon">−</span>
+        </div>
+        <div class="chatbot-body" id="chatbotBody">
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="message bot-message">
+                    <div class="message-content">
+                        <p>¡Hola! 👋 Soy tu asistente virtual de BioSmart Mobile Home. Estoy aquí para ayudarte a tomar la mejor decisión sobre tu casa móvil inteligente.</p>
+                        <p>¿En qué puedo ayudarte hoy?</p>
+                    </div>
+                </div>
+            </div>
+            <div class="chatbot-suggestions" id="chatbotSuggestions">
+                <button class="suggestion-btn" onclick="sendSuggestion('¿Qué características incluyen?')">¿Qué características incluyen?</button>
+                <button class="suggestion-btn" onclick="sendSuggestion('¿Cómo funciona la automatización?')">¿Cómo funciona la automatización?</button>
+                <button class="suggestion-btn" onclick="sendSuggestion('¿Cuánto puedo ahorrar en energía?')">¿Cuánto puedo ahorrar en energía?</button>
+            </div>
+            <div class="chatbot-input-container">
+                <input type="text" id="userInput" placeholder="Escribe tu pregunta..." onkeypress="handleKeyPress(event)">
+                <button class="send-button" onclick="sendMessage()">Enviar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contáctanos</h2>
+            <p class="section-subtitle">
+                ¿Interesado en conocer más sobre nuestras casas móviles inteligentes? 
+                Completa el formulario y nos pondremos en contacto contigo.
+            </p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>¿Por qué elegir BioSmart?</h3>
+                    <p>
+                        En BioSmart Mobile Home, nos especializamos en crear viviendas que 
+                        combinan la última tecnología con la sostenibilidad ambiental.
+                    </p>
+                    <div class="contact-features">
+                        <div class="contact-feature">
+                            <span class="contact-icon">📞</span>
+                            <div>
+                                <h4>Atención Personalizada</h4>
+                                <p>Nuestro equipo está listo para ayudarte</p>
+                            </div>
+                        </div>
+                        <div class="contact-feature">
+                            <span class="contact-icon">🚀</span>
+                            <div>
+                                <h4>Entrega Rápida</h4>
+                                <p>Procesos optimizados y eficientes</p>
+                            </div>
+                        </div>
+                        <div class="contact-feature">
+                            <span class="contact-icon">💚</span>
+                            <div>
+                                <h4>Compromiso Ambiental</h4>
+                                <p>100% sostenible y eco-friendly</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form id="contactForm" class="contact-form" action="https://formspree.io/f/xwpaekjj" method="POST">
+                    <div class="form-group">
+                        <label for="name">Nombre Completo *</label>
+                        <input type="text" id="name" name="name" required placeholder="Tu nombre completo">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Teléfono</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+34 123 456 789">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Asunto *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Selecciona un asunto</option>
+                            <option value="informacion">Solicitar Información</option>
+                            <option value="cotizacion">Solicitar Cotización</option>
+                            <option value="visita">Agendar Visita</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensaje *</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Cuéntanos sobre tu proyecto o consulta..."></textarea>
+                    </div>
+                    <div id="formMessage" class="form-message"></div>
+                    <button type="submit" class="submit-button">
+                        <span class="button-text">Enviar Mensaje</span>
+                        <span class="button-loader" style="display: none;">⏳</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 BioSmart Mobile Home. Todos los derechos reservados.</p>
+            <p class="footer-tagline">Viviendas inteligentes para un futuro sostenible</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
